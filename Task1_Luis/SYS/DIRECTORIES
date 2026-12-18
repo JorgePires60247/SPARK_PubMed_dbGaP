@@ -1,0 +1,10 @@
+baseFolder=$(readlink -f $0 | rev | cut -d'/' -f3- | rev)
+
+lv1d=$baseFolder/DATA/L1
+lv2d=$baseFolder/DATA/L2
+lv3d=$baseFolder/DATA/L3
+
+sysd=$baseFolder/SYS
+tmpd=$baseFolder/TMP
+
+tmp=$tmpd/tmp_$$
